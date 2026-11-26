@@ -8,3 +8,6 @@ Fotos: copiar imágenes autorizadas a assets/img y configurar fotos: [{src:'asse
 
 ## GitHub Pages
 Crear un repositorio público, subir el contenido de esta carpeta (index.html debe quedar en la raíz), Settings > Pages > Deploy from a branch > main > / (root) > Save. GitHub mostrará la URL publicada. No subir los comprobantes originales. Confirmar cesión y datos actualizados antes de publicar. Actualizar también los metadatos de index.html cuando cambie el porcentaje. Revisar las condiciones de uso del alojamiento para la publicación particular.
+
+## V1.1
+WhatsApp configurado. Las dos imágenes del dúplex son referencias de otra tipología; verificar autorización de publicación y confirmar el modelo 1D antes de sustituirlas. Correo pendiente.
