@@ -1,0 +1,1 @@
+window.PLAN = { porcentaje:55.22, fecha:'04/11/2026', cuota:101355.33, pagadas:535, adelantadas:445, mora:0, superficie:40, alta:'16/05/2019', producto:'Casa FUTURA 1D FULL', emprendimiento:'Natania Mendoza SurOeste', fideicomiso:'ARM02', whatsapp:'', correo:'', contacto:'Venta particular', fotos:[] };
