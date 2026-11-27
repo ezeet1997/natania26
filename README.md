@@ -11,3 +11,6 @@ Crear un repositorio público, subir el contenido de esta carpeta (index.html de
 
 ## V1.1
 WhatsApp configurado. Las dos imágenes del dúplex son referencias de otra tipología; verificar autorización de publicación y confirmar el modelo 1D antes de sustituirlas. Correo pendiente.
+
+## V1.2
+Precio orientativo provisional USD 25.000 (editable en precioUSD de js/config.js; no es una tasación). Confirmar antes de publicar. Se elimina el importe mensual y las preguntas frecuentes. Se enfatiza la cesión de carpeta.
