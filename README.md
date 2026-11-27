@@ -9,8 +9,5 @@ Fotos: copiar imágenes autorizadas a assets/img y configurar fotos: [{src:'asse
 ## GitHub Pages
 Crear un repositorio público, subir el contenido de esta carpeta (index.html debe quedar en la raíz), Settings > Pages > Deploy from a branch > main > / (root) > Save. GitHub mostrará la URL publicada. No subir los comprobantes originales. Confirmar cesión y datos actualizados antes de publicar. Actualizar también los metadatos de index.html cuando cambie el porcentaje. Revisar las condiciones de uso del alojamiento para la publicación particular.
 
-## V1.1
-WhatsApp configurado. Las dos imágenes del dúplex son referencias de otra tipología; verificar autorización de publicación y confirmar el modelo 1D antes de sustituirlas. Correo pendiente.
-
-## V1.2
-Precio orientativo provisional USD 25.000 (editable en precioUSD de js/config.js; no es una tasación). Confirmar antes de publicar. Se elimina el importe mensual y las preguntas frecuentes. Se enfatiza la cesión de carpeta.
+## V1.3
+Precio orientativo USD 50.000 indicado por el vendedor, negociable. Tipología de 1 dormitorio. Se retiraron las imágenes y especificaciones de dos dormitorios para evitar confusión. WhatsApp activo; correo pendiente.
